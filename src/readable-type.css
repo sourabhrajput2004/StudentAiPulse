@@ -1,0 +1,55 @@
+/* Readable type scale: body copy stays comfortable; metadata remains secondary. */
+body { font-size:18px; }
+.sidebar .nav-item,.topbar .button,.button { font-size:16px; }
+.workspace-label,.eyebrow,.page-heading .eyebrow,.hero-label,.date-line > span:first-child { font-size:13px!important; }
+.sidebar-profile div > span,.nav-count,.area-meta,.task-criterion,.pill,.footer,.footer .button,.readiness-ring span,.readiness-help,.section-intro > span { font-size:14px!important; }
+.date-line { font-size:15px; }
+.breadcrumb,.breadcrumb > strong { font-size:16px; }
+.page-heading p,.panel-heading p,.workspace-area p,.task-content p,.next-step-panel p { font-size:16px; }
+.workspace-area .button,.next-step-panel .button { font-size:16px; }
+
+/* Dashboard labels and compact progress details. */
+.dashboard-card-heading p,.recent-attempt > div > span,.skill-focus-row > div > span,.weekly-plan-next { font-size:14px; }
+.dashboard-detail-card .status-link,.dashboard-empty .button,.dashboard-inline-link,.dashboard-card-action { font-size:14px; }
+.dashboard-empty p,.weekly-plan-summary { font-size:15px; }
+.dashboard-interview-source,.dashboard-interview-tags span { font-size:13px; }
+
+/* Learning plan and settings helper text. */
+.plan-source-badge,.plan-metric-main > span,.plan-budget-caption,.plan-completion-metric,.plan-fallback-notice p,.plan-budget-pill,.plan-task-completion { font-size:13px; }
+.plan-filter-row .filter-tabs button,.plan-task-panel .task-row .duration,.plan-task-panel .task-criterion,.plan-source-explainer p { font-size:14px; }
+.settings-model-row,.settings-feature-list h3,.settings-feature-list ul,.settings-storage-facts span,.settings-private-key-note,.settings-privacy-note > strong,.settings-privacy-note p,.settings-limit-note { font-size:13px; }
+
+/* Interview labels, question metadata, and guidance. */
+.interview-source-chip,.interview-question-entry-heading,.interview-question-entry .field > span,.interview-answer-counter,.interview-submit-row > span,.interview-ai-capability p,.interview-guide-card li,.interview-history-meta,.interview-history-count { font-size:13px; }
+.interview-fallback-notice p,.interview-privacy-hint,.interview-feedback-section h3,.interview-feedback-section h4,.interview-feedback-section .tags > span,.interview-feedback-section > .tags > p,.interview-reference-answer summary,.interview-reference-answer p,.interview-improvement-tip p,.interview-history summary,.interview-history-answer p,.interview-history-tip,.interview-disclosure { font-size:14px; }
+.interview-question-modern > span,.interview-set-summary > span,.interview-role-source > div span { font-size:13px; }
+.interview-backend-notice { font-size:14px; }
+
+/* Public pages, auth forms, and mobile comfort. */
+.public-nav nav a,.auth-form .field,.auth-switch,.auth-footer,.public-footer > span { font-size:15px; }
+.landing-kicker,.preview-caption,.hero-support,.landing-benefits > div,.landing-section-heading p,.landing-feature-grid p,.landing-cta p { font-size:15px; }
+@media(max-width:700px) {
+  body { font-size:17px; }
+  .page-heading p,.panel-heading p,.workspace-area p,.task-content p,.next-step-panel p { font-size:16px; }
+  .topbar .header-logout,.breadcrumb > strong { font-size:14px; }
+  .date-line,.sidebar-profile div > span { font-size:14px; }
+}
+
+/* Topic-selectable assessments. */
+.assessment-configure-panel { grid-template-columns:minmax(190px,.65fr) minmax(0,1.35fr); align-items:center; gap:28px; }
+.assessment-selection-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:20px 0 14px; }
+.assessment-selection-grid .field { display:grid; gap:7px; min-width:0; }
+.assessment-selection-grid .field > span { font-size:14px; font-weight:650; }
+.assessment-selection-grid select,.assessment-selection-grid input { width:100%; min-width:0; font-size:16px; }
+.assessment-source-notice,.assessment-warning,.assessment-ai-note { display:flex; align-items:flex-start; gap:10px; border-radius:10px; font-size:14px; line-height:1.6; }
+.assessment-source-notice { margin:0 0 15px; padding:12px 14px; border:1px solid #dce5f2; color:#526886; background:#f8faff; }
+.assessment-source-notice.ai { border-color:#e1daf6; color:#63578f; background:#faf8ff; }
+.assessment-source-dot { width:9px; height:9px; margin-top:6px; flex:0 0 9px; border-radius:50%; background:#8796ae; }
+.assessment-source-notice.ai .assessment-source-dot { background:#806bd1; }
+.assessment-warning { margin:0 0 15px; padding:12px 14px; border:1px solid #ead9b4; color:#795e34; background:#fffaf0; }
+.assessment-warning svg,.assessment-ai-note svg { flex:0 0 auto; margin-top:2px; }
+.assessment-ai-note { margin:16px 0; padding:12px 14px; border:1px solid #e1e7f2; color:#6d7e99; background:#f8faff; }
+.assessment-ai-note svg { color:#7183cc; }
+.assessment-question-count { max-width:55%; text-align:right; }
+@media(max-width:800px) { .assessment-configure-panel { grid-template-columns:1fr; }.assessment-configure-panel .assessment-hero-art { max-width:360px; margin:auto; } }
+@media(max-width:520px) { .assessment-selection-grid { grid-template-columns:1fr; gap:11px; }.assessment-configure-panel { gap:8px; }.assessment-question-count { max-width:none; } }
