@@ -46,6 +46,29 @@ function ProjectForm({ data, project, close, refresh, toast }) {
 
   async function save(event) {
     event.preventDefault();
+    const requiredFields = [
+      ["Project name", form.title, 2],
+      ["Project description", form.description, 10],
+      ["Your contribution", form.contribution, 10],
+      ["Skill evidence", form.skill_evidence, 10],
+    ];
+    const invalidField = requiredFields.find(([, value, minimum]) => value.trim().length < minimum);
+    if (invalidField) {
+      setError(`${invalidField[0]} must be at least ${invalidField[2]} characters.`);
+      return;
+    }
+    if (form.url.trim()) {
+      try {
+        new URL(form.url);
+      } catch {
+        setError("Enter a valid project link, or leave the field blank.");
+        return;
+      }
+    }
+    if (!form.skills.length) {
+      setError("Select at least one skill demonstrated by this project.");
+      return;
+    }
     setBusy(true);
     setError("");
     try {
@@ -64,11 +87,13 @@ function ProjectForm({ data, project, close, refresh, toast }) {
   }
 
   return (
-    <Modal title={project ? "Edit project" : "Add to your portfolio"} close={close} wide>
-      <form onSubmit={save} className="modal-form project-form">
+    <Modal title={project ? "Edit project" : "Add to your portfolio"} close={close} wide className="project-form-modal">
+      <form noValidate onSubmit={save} className="modal-form project-form">
         <Field label="Project name"><input required minLength={2} maxLength={100} value={form.title} onChange={change("title")} placeholder="e.g. Campus Expense Tracker" /></Field>
-        <Field label="Project description"><textarea required minLength={10} maxLength={1500} rows={3} value={form.description} onChange={change("description")} placeholder="A short overview of the project and its purpose" /></Field>
-        <Field label="Your contribution"><textarea required minLength={10} maxLength={1000} rows={3} value={form.contribution} onChange={change("contribution")} placeholder="I designed the database schema and built the reporting APIâ€¦" /></Field>
+        <div className="project-form-row project-copy-row">
+          <Field label="Project description"><textarea required minLength={10} maxLength={1500} rows={3} value={form.description} onChange={change("description")} placeholder="A short overview of the project and its purpose" /></Field>
+          <Field label="Your contribution"><textarea required minLength={10} maxLength={1000} rows={3} value={form.contribution} onChange={change("contribution")} placeholder="What you designed, built or contributed" /></Field>
+        </div>
         <Field label="Skill evidence"><textarea required minLength={10} maxLength={1000} rows={3} value={form.skill_evidence} onChange={change("skill_evidence")} placeholder="I used SQL joins to combine records and Python to validate the imported dataâ€¦" /></Field>
         <fieldset className="project-technology-picker">
           <legend>Technology stack <span>{form.technologies.length} selected</span></legend>

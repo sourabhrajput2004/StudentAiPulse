@@ -1,0 +1,444 @@
+%PDF-1.4
+% StudentPulse AI demo video script
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R] /Count 12 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1742 >>
+stream
+q 0.975 0.985 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 714.0 92.0 5.0 re f Q
+BT /F2 12.0 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 770.0 Tm (STUDENTPULSE AI) Tj ET
+BT /F2 9.0 Tf 0.340 0.440 0.650 rg 1 0 0 1 50.0 687.0 Tm (MSE-2 PROJECT DEMONSTRATION) Tj ET
+BT /F2 31.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 627.0 Tm (Demo Video Script) Tj ET
+BT /F1 15.0 Tf 0.340 0.420 0.530 rg 1 0 0 1 50.0 590.0 Tm (A page-by-page English walkthrough of the current) Tj ET
+BT /F1 15.0 Tf 0.340 0.420 0.530 rg 1 0 0 1 50.0 569.0 Tm (StudentPulse AI application) Tj ET
+q 0.940 0.960 0.990 rg 50.0 445.0 495.0 100.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 445.0 4.0 100.0 re f Q
+BT /F2 10.0 Tf 0.340 0.420 0.530 rg 1 0 0 1 68.0 518.0 Tm (Presenter) Tj ET
+BT /F2 11.0 Tf 0.100 0.170 0.280 rg 1 0 0 1 185.0 518.0 Tm (Sourabh Singh) Tj ET
+BT /F2 10.0 Tf 0.340 0.420 0.530 rg 1 0 0 1 68.0 492.0 Tm (Roll number) Tj ET
+BT /F2 11.0 Tf 0.100 0.170 0.280 rg 1 0 0 1 185.0 492.0 Tm (2628MCA0027) Tj ET
+BT /F2 10.0 Tf 0.340 0.420 0.530 rg 1 0 0 1 68.0 466.0 Tm (Programme) Tj ET
+BT /F2 11.0 Tf 0.100 0.170 0.280 rg 1 0 0 1 185.0 466.0 Tm (MCA) Tj ET
+BT /F2 11.0 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 404.0 Tm (Estimated recording time: 10 to 12 minutes at a steady pace) Tj ET
+BT /F1 9.0 Tf 0.370 0.430 0.510 rg 1 0 0 1 50.0 374.0 Tm (Use a demo account with non-personal example data. Replace account-specific values) Tj ET
+BT /F1 9.0 Tf 0.370 0.430 0.510 rg 1 0 0 1 50.0 360.0 Tm (with what is actually visible during recording.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (1 / 12) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2576 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (1. Opening and landing page) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Show the public home page. Scroll from the hero to the feature and) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (how-it-works sections, then point to Log in and Sign up.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (Hello, my name is Sourabh Singh, and this video demonstrates our project, StudentPulse AI.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (It is a student success and career-readiness platform built to bring learning, assessments,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (project evidence, interview practice, and weekly planning into one workspace.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 581.1 Tm (I am starting on the public landing page. The main message is that a student can understand) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (their skills and plan what to practise next. The page introduces the purpose of the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (platform, its main features, and how a student moves from a career goal to skill practice.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (The navigation provides links to the home, features, and how-it-works sections, along with) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 523.9 Tm (Log in and Sign up.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (The landing page is for explaining the product before a user enters an account. After) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (reviewing it, a new student can choose Sign up, while a returning student can choose Log in.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (For this recording I will use a demo account and avoid showing private credentials.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (2 / 12) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2378 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (2. Account access and password recovery) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open Sign up or Log in. Briefly show the Forgot password flow without) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (revealing an actual OTP or password.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (The account pages let a student register or sign in. The application stores passwords as) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (salted hashes and uses a server-managed session after login.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 595.4 Tm (If a student forgets a password, the recovery page requests a one-time code by email. The) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 581.1 Tm (student enters the code on the recovery page, verifies it, and then sets a new password. The) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (OTP expires and can only be used once. I will not display a real password or one-time code) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (in this recording.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 531.2 Tm (After successful sign-in, the student enters the protected workspace. The navigation) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 516.9 Tm (provides separate pages for the overview, profile, assessments, skill analysis, projects,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (interview practice, learning plan, and workspace settings. The sidebar can expand or) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (collapse, and on a smaller screen it opens as a mobile navigation menu.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (3 / 12) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2707 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (3. Overview dashboard) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Show the readiness card, summary tiles, recent activity and next focus.) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (Open the readiness details if there is saved demo evidence.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (This is the Overview dashboard. It gives the student a quick summary of their workspace: the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (selected career goal, the readiness indicator, assessed skills, projects, weekly task) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (progress, and academic average when those records exist.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 581.1 Tm (The readiness indicator is a summary of the role skills measured so far. A student can open) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (its details to see how the number is calculated and which skill evidence contributes. If an) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (account has no assessment or project-check evidence yet, the app should show unassessed or) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (empty states instead of inventing a result.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 516.9 Tm (The dashboard also surfaces recent assessment activity, current learning-plan progress, and) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (a suggested next focus when there is saved data. The tiles are shortcuts into the related) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (pages. The Export option in the top navigation downloads the signed-in student's workspace) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (data as JSON. The dashboard is a summary; the detailed evidence is available on the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 459.7 Tm (assessment, skill analysis, project, and plan pages.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (4 / 12) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2993 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (4. My profile and academic performance) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open My profile. Show edit mode, save/cancel, photo control and academic) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (Add marks / edit / delete interactions.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (The My profile page stores the student's personal learning context. The student can edit the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (name, course, college, semester, target career role, weekly study hours, short profile) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (details, and profile photo. The form enters edit mode when requested. Save and Cancel are) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 588.1 Tm (available while editing; Save stays disabled until a change is made.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (The career role matters because the role determines which skills appear in assessment and) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (skill analysis. Weekly study hours help the learning plan fit the student's schedule.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (Changing the role updates the role targets while keeping saved evidence available where it) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 523.9 Tm (still maps.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (The Academic performance section is separate from technical skill scores. A student can add) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (a subject and marks, then edit or delete a subject record. The displayed percentage is) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (calculated from marks earned and maximum marks. These academic results are shown in the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 459.7 Tm (workspace, but they are not silently mixed into the technical readiness formula.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 438.4 Tm (This page gives the rest of the application a role and schedule to work with. Next I will) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 424.1 Tm (show how the student learns a topic before taking an assessment.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (5 / 12) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 3344 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (5. Assessments: learn first, then take the quiz) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open Assessments. Choose a domain, specialization, technology and topic.) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (Show lesson sequence, example, puzzle, tutor and the question-count step before assessment.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (The Assessments page starts with topic selection. The student chooses a study domain,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (specialization, language or technology, and a focus topic. The available choices change with) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (the selected area so the assessment stays related to the selected subject.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 581.1 Tm (The student learns before starting the quiz. A lesson explains the topic with theory, a) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (worked example, and a detailed explanation. The student can move through the lesson steps) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (and complete the interactive puzzle. If something is unclear, the topic study buddy can) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (answer a question about the selected lesson. AI assistance is optional, and the page labels) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 523.9 Tm (a Gemini response or a local topic guide.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (After the lesson and puzzle, the student chooses how many questions to practise and starts) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (the MCQ assessment. Answers are submitted to the backend. Python compares them with the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (question answer key and calculates the score. The result screen shows the score, each) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 459.7 Tm (submitted answer, the correct answer, and an explanation. The attempt is saved in assessment) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 445.4 Tm (history, where an earlier result can be reviewed or deleted.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 424.1 Tm (This assessment is a learning indicator for selected topics, not a guarantee about an) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 409.8 Tm (employer's interview questions. It measures the submitted quiz answers and provides a) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 395.5 Tm (starting point for more practice.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (6 / 12) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 3419 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (6. Skill analysis and readiness) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open Skill analysis. Show role skills, current score, target, gap,) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (assessment source and project-check source. Open the calculation details.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (Skill analysis compares evidence with the skills expected for the selected career role. Each) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (row shows the role skill, assessment score where available, project-check score where) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (available, current score, target, and gap. Skills with no evidence are marked unassessed.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 581.1 Tm (The gap is calculated as the target minus the current score. If the value is positive, that) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (many points remain to reach the target. If it is zero, the target has been reached. The) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (application uses the configured role target as a learning benchmark; it is not a placement) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (cutoff.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 516.9 Tm (When a skill has both an assessment score and a project skill-check score, the current score) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (is the simple average of those available sources. If only one source exists, the current) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (score uses that source. For example, an 80 percent assessment and a 67 percent project check) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (would average to 73.5 percent. That is only an illustration of the calculation, not a real) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 459.7 Tm (result from this account.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 438.4 Tm (The readiness indicator averages target-normalised contributions across the selected role's) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 424.1 Tm (skills. An unassessed skill contributes zero measured readiness. Academic marks, interview) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 409.8 Tm (practice, and completed learning tasks are tracked separately. This page is useful because a) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 395.5 Tm (student can trace a number back to its evidence rather than treating the overall readiness) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 381.2 Tm (figure as a mystery.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (7 / 12) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 3314 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (7. My projects and project skill checks) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open My projects. Show a project card, details overlay, add/edit form and) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (the Check skills action. Avoid exposing a private repository link.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (The My projects page is the student's portfolio. A project card can be opened to see its) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (details. When adding or editing a project, the student records a title, description,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (technologies and tools, status, project link if appropriate, personal contribution, and the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 588.1 Tm (skills demonstrated by that work. Completed and in-progress projects can be viewed) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 573.8 Tm (separately.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (The project is useful as supporting skill evidence, but simply adding a project does not) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (automatically award a score. The student can open the project details and choose Check) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 523.9 Tm (skills. The application creates a small question set using the saved project title,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 509.6 Tm (description, contribution, technologies, and linked skills. The student answers those) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 495.3 Tm (questions, and the backend scores the check.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (A project skill-check result can then appear as evidence for related skills in Skill) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 459.7 Tm (analysis. The application uses the information entered by the student; it does not inspect) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 445.4 Tm (the repository or prove who wrote the code. This makes the boundary of the project evidence) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 431.1 Tm (clear.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 409.8 Tm (The student can edit or remove project records. The project page therefore shows both what) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 395.5 Tm (work is in the portfolio and what skill evidence has been measured through the associated) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 381.2 Tm (check.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (8 / 12) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 3120 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (8. Learning plan) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open Learning plan. Show To do and Completed filters, task topic/skill,) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (time estimate, details and completion toggle. Mention source badge.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (The Learning plan organises what to practise next. It uses the selected career role,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (measured skill gaps, and available weekly study hours. Topics with a measured score below) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (the role target can be included so the plan focuses practice on areas that need attention.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 588.1 Tm (Unassessed skills are shown separately and need evidence before a gap can be calculated.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (Each task is linked to a skill or topic and can show an estimated time, practice) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (information, and a completion criterion. The student can switch between All tasks, To do,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (and Completed, then mark a task complete or incomplete. Progress updates in the plan and on) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 523.9 Tm (the dashboard.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (When Gemini is configured, the app can request a personalised plan. If Gemini is) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (unavailable, the local task catalogue can provide tasks and the page labels that source. The) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (local fallback is useful because the student can still work on a topic without a successful) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 459.7 Tm (external AI call.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 438.4 Tm (The plan is based on current saved evidence and the weekly time budget. If the student) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 424.1 Tm (changes the available study hours, they can generate a new plan for the updated schedule. It) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 409.8 Tm (is a practical practice guide, not a complete course or a promise of placement.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (9 / 12) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 3215 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (9. Interview practice and history) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open Interview practice. Show role-derived selections, question set,) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (voice recording controls, saved take, review and history overlay.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (Interview practice prepares the student to explain technical ideas aloud. The role comes) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (from the saved profile. The student chooses a development area, a relevant language or tool,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (a focus topic, a difficulty level, and the number of questions.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 581.1 Tm (The app can generate fresh questions with Gemini or use the local practice bank. The source) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (is labelled on the page. Gemini question generation is not a live search of verified company) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (interview records, so no question is guaranteed to appear in a real interview.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 531.2 Tm (For each question, the student can start a voice recording, stop it, listen to the take,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 516.9 Tm (record again, and save multiple takes. English transcription may be available in the) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 502.6 Tm (browser; if transcription is unavailable, the student can enter or correct a transcript) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (after recording. Saved voice clips remain in the signed-in workspace. The student can submit) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (the answers for review. Gemini feedback is guidance, while the local checklist only matches) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 459.7 Tm (keywords and does not grade full reasoning.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 438.4 Tm (Interview history groups saved question sets. Opening a set shows its questions, the saved) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 424.1 Tm (answers and recordings, topics covered, and topics to practise. Interview feedback helps) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 409.8 Tm (identify practice areas but does not alter the Python-calculated skill score.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (10 / 12) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 2605 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (10. Workspace settings, export and sign out) Tj ET
+q 0.930 0.960 0.990 rg 50.0 676.0 495.0 44.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 676.0 3.0 44.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Open Workspace settings. Show Gemini status/model and data actions.) Tj ET
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 688.0 Tm (Mention clear records confirmation only; do not execute it. Finish with Log out.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 651.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 631.0 Tm (Workspace settings contains the AI configuration status, account data actions, and workspace) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 616.7 Tm (reset control. The Gemini section shows whether the model is connected, configured, or not) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 602.4 Tm (configured. The API key stays in backend configuration and should not be shown in a browser) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 588.1 Tm (capture or presentation.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 566.8 Tm (The My data section provides Export my data. It downloads the signed-in account's workspace) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 552.5 Tm (as a JSON file. The page also links back to the student profile. Clear workspace records) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 538.2 Tm (removes saved marks, assessments, projects, plans, interviews, and voice recordings while) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 523.9 Tm (keeping the account and profile. The application asks for the exact confirmation phrase) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 509.6 Tm (before clearing records. I will show the control but will not clear the demo account.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 488.3 Tm (To finish the demonstration, I use Log out in the top navigation. The session is revoked and) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 474.0 Tm (the application returns to the public entry flow.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (11 / 12) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 1980 >>
+stream
+q 1.000 1.000 1.000 rg 0.0 0.0 595.0 842.0 re f Q
+q 0.160 0.380 0.850 rg 50.0 791.0 42.0 3.0 re f Q
+BT /F2 8.5 Tf 0.340 0.440 0.680 rg 1 0 0 1 50.0 772.0 Tm (DEMO SCENE) Tj ET
+BT /F2 20.0 Tf 0.080 0.160 0.300 rg 1 0 0 1 50.0 738.0 Tm (11. Closing) Tj ET
+q 0.930 0.960 0.990 rg 50.0 689.0 495.0 31.0 re f Q
+q 0.200 0.420 0.840 rg 50.0 689.0 3.0 31.0 re f Q
+BT /F1 9.5 Tf 0.290 0.380 0.510 rg 1 0 0 1 64.0 701.0 Tm (On screen: On screen: Return to the landing page or show the closing slide.) Tj ET
+BT /F2 8.5 Tf 0.120 0.350 0.790 rg 1 0 0 1 50.0 664.0 Tm (SPOKEN SCRIPT) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 644.0 Tm (To conclude, StudentPulse AI connects a student's career goal with topic learning,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 629.7 Tm (assessment results, project checks, skill analysis, a weekly plan, and interview practice.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 615.4 Tm (Python handles validation and measurable scoring. Gemini can assist with selected learning) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 601.1 Tm (and practice features, with local fallbacks available for supported flows.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 579.8 Tm (The readiness indicator is meant to guide practice. It is not an employment prediction or a) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 565.5 Tm (placement guarantee. The value of the prototype is that a student can inspect the evidence,) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 551.2 Tm (understand a skill gap, and choose a reasonable next practice step.) Tj ET
+BT /F1 10.5 Tf 0.120 0.170 0.250 rg 1 0 0 1 50.0 529.9 Tm (Thank you for watching this demonstration of StudentPulse AI.) Tj ET
+q 0.84 0.88 0.93 RG 0.6 w 50 38 m 545 38 l S Q
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 50.0 24.0 Tm (StudentPulse AI  |  Demo video script) Tj ET
+BT /F2 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 515.0 24.0 Tm (12 / 12) Tj ET
+endstream
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000000045 00000 n 
+0000000094 00000 n 
+0000000227 00000 n 
+0000000324 00000 n 
+0000000426 00000 n 
+0000000562 00000 n 
+0000002355 00000 n 
+0000002491 00000 n 
+0000005118 00000 n 
+0000005255 00000 n 
+0000007685 00000 n 
+0000007823 00000 n 
+0000010582 00000 n 
+0000010720 00000 n 
+0000013765 00000 n 
+0000013903 00000 n 
+0000017299 00000 n 
+0000017437 00000 n 
+0000020908 00000 n 
+0000021046 00000 n 
+0000024412 00000 n 
+0000024550 00000 n 
+0000027722 00000 n 
+0000027860 00000 n 
+0000031127 00000 n 
+0000031265 00000 n 
+0000033922 00000 n 
+0000034060 00000 n 
+trailer
+<< /Size 29 /Root 1 0 R >>
+startxref
+36092
+%%EOF
