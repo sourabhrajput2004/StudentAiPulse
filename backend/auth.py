@@ -156,11 +156,18 @@ class AuthStore:
         with self.connect() as db:
             db.execute("DELETE FROM sessions WHERE token_hash=?", (hashlib.sha256((token or "").encode()).hexdigest(),))
 
+    def account_exists(self, email):
+        with self.connect() as db:
+            return db.execute("SELECT 1 FROM users WHERE email=?", (email,)).fetchone() is not None
+
     def request_password_reset(self, email):
         timestamp = time.time()
         email_hash = hashlib.sha256(email.encode()).hexdigest()
         with self.connect() as db:
             db.execute("BEGIN IMMEDIATE")
+            user = db.execute("SELECT id,email FROM users WHERE email=?", (email,)).fetchone()
+            if not user:
+                return None
             limit = db.execute("SELECT * FROM reset_limits WHERE email_hash=?", (email_hash,)).fetchone()
             if limit and (timestamp - limit["last_at"] < 60 or (timestamp - limit["first_at"] < 3600 and limit["requests"] >= 5)):
                 raise HTTPException(429, "Please wait before requesting another recovery email.")
@@ -168,9 +175,6 @@ class AuthStore:
             requests = limit["requests"] + 1 if limit and first_at == limit["first_at"] else 1
             db.execute("INSERT INTO reset_limits VALUES (?,?,?,?) ON CONFLICT(email_hash) DO UPDATE SET first_at=excluded.first_at,last_at=excluded.last_at,requests=excluded.requests", (email_hash, first_at, timestamp, requests))
             db.execute("DELETE FROM password_resets WHERE expires_at<?", (timestamp,))
-            user = db.execute("SELECT id,email FROM users WHERE email=?", (email,)).fetchone()
-            if not user:
-                return None
             token = secrets.token_urlsafe(32)
             db.execute("INSERT INTO password_resets VALUES (?,?,?)", (hashlib.sha256(token.encode()).hexdigest(), user["id"], timestamp + 900))
             return {"email": user["email"], "token": token}
@@ -196,7 +200,7 @@ class AuthStore:
         recovery = self.request_password_reset(email)
         challenge = secrets.token_urlsafe(32)
         if not recovery:
-            return challenge, None
+            raise HTTPException(404, "No account exists with this email address. Check the email and try again.")
         self.cancel_password_reset(recovery["token"])
         code = f"{secrets.randbelow(1000000):06d}"
         with self.connect() as db:

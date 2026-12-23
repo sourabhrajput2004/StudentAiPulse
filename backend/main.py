@@ -512,6 +512,8 @@ def forgot_password(details: RecoveryRequest, request: Request):
 
 @app.post("/api/auth/request-otp")
 def request_otp(details: RecoveryRequest, request: Request):
+    if not auth.account_exists(details.email):
+        raise HTTPException(404, "No account exists with this email address. Check the email and try again.")
     settings = load_mail_settings(auth)
     mode, _ = delivery_settings(request, settings)
     challenge, code = auth.request_otp(details.email)
@@ -521,7 +523,7 @@ def request_otp(details: RecoveryRequest, request: Request):
         except Exception:
             auth.cancel_otp(challenge)
             raise HTTPException(503, "OTP email could not be sent. Please try again later.") from None
-    return {"message": "If this email has an account, an OTP has been sent. Check your inbox and spam folder.", "challenge": challenge, "delivery": mode}
+    return {"message": "OTP sent to your registered email. Check your inbox and spam folder.", "challenge": challenge, "delivery": mode}
 
 
 @app.post("/api/auth/verify-otp")

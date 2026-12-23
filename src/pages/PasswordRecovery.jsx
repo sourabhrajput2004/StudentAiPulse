@@ -36,7 +36,7 @@ export default function PasswordRecovery({ navigate, onReset }) {
     try {
       const response = await api("/auth/request-otp", { method: "POST", body: { email } });
       setChallenge(response.challenge); setCode(""); setVerified(false); setPassword(""); setConfirmation(""); setCooldown(60);
-      setNotice(response.delivery === "local" ? "Local delivery is active. Find the OTP in the newest password-otp HTML message in data/mail on this computer." : "We sent a one-time code if this email has an account. Check your inbox and spam folder.");
+      setNotice(response.delivery === "local" ? "Local delivery is active. Find the OTP in the newest password-otp HTML message in data/mail on this computer." : "OTP sent to your registered email. Check your inbox and spam folder.");
     } catch (error) { setError(error.message); }
     finally { setBusy(false); }
   }
